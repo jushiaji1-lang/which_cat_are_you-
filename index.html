@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Which Cat Are You?</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="page">
+        <header class="top-bar">
+            <div class="brand">🐾 cat personality club</div>
+            <div class="top-note">a tiny quiz for cat lovers</div>
+        </header>
+
+        <main class="main-card">
+
+            <section id="welcome-screen" class="screen welcome-screen">
+                <div class="decor decor-one">✿</div>
+                <div class="decor decor-two">♡</div>
+
+                <img src="oiia-cat.gif" alt="Spinning OIIA cat" class="welcome-cat">
+                <p class="eyebrow">MEOW! NICE TO MEET YOU</p>
+                <h1>Which Cat<br>Are You?</h1>
+                <p class="intro">
+                    Are you a chaotic orange cat, a mysterious void,
+                    or a cozy little cream cat?
+                </p>
+                <p class="small-intro">
+                    Answer 15 fun questions and discover your cat personality!
+                </p>
+
+                <button id="start-button" class="primary-button">
+                    Let's find out! <span>→</span>
+                </button>
+
+                <div class="welcome-footer">✮made by a cat lover, for a cat lover✮ <br> by Angela Demen(aji)</div>
+            </section>
+
+            <section id="quiz-screen" class="screen hidden">
+                <div class="quiz-header">
+                    <span class="quiz-label">CAT PERSONALITY QUIZ</span>
+                    <span id="question-counter">01 / 15</span>
+                </div>
+
+                <div class="progress-track">
+                    <div id="progress-bar" class="progress-bar"></div>
+                </div>
+
+                <div class="question-area">
+                    <div class="question-decoration">🐾</div>
+                    <h2 id="question-text">Question goes here</h2>
+                    <p class="choose-note">Choose the answer that feels most like you.</p>
+                    <div id="answer-buttons" class="answer-list"></div>
+                </div>
+
+                <div class="quiz-footer">
+                    <button id="back-button" class="back-button">← Back</button>
+                    <span>take your time ♡</span>
+                </div>
+            </section>
+
+            <section id="result-screen" class="screen hidden">
+                <div class="result-top">
+                    <p class="eyebrow">YOUR CAT PERSONALITY IS...</p>
+                    <img id="main-cat-meme" class="main-cat-meme" src="" alt="Your cat meme">
+                    <h2 id="main-cat-name">Your Cat Type</h2>
+                    <p id="main-cat-tagline" class="result-tagline"></p>
+                    <p id="main-cat-description" class="result-description"></p>
+                </div>
+
+                <div class="match-section">
+                    <h3>Your cat personality matches</h3>
+                    <p class="match-note">Your top three results based on your answers.</p>
+                    <div id="match-list" class="match-list"></div>
+                </div>
+
+                <p class="result-disclaimer">
+                    Just for fun! Cat coat colors and patterns don't determine real personalities.
+                </p>
+
+                <button id="restart-button" class="primary-button">
+                    Take the quiz again <span>↻</span>
+                </button>
+            </section>
+
+        </main>
+
+        <footer class="site-footer">
+            <span> 𓃠u ii ai𓃠 </span>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+ 
